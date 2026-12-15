@@ -6,11 +6,13 @@ Study patterns in urban fire causes to inform policy intervention and emergency 
 2. Do associations exist between causes of fires that explain the underlying structure in our data?
 3. Can cause of fire data be reduced to easily ‘map’ different types of counties?
 
-## Requirements
+## Libraries used
 * flexclust
+* factoextra
 * tidyverse
 * cluster
 * plotly
+* reshape2 
 
 ## Data
 [CAUSES OF FIRES ATTENDED BY FIRE BRIGADES IN 2016](https://data.gov.ie/dataset/causes-of-fires-attended-by-fire-brigades-in-2016)
