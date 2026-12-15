@@ -46,6 +46,6 @@ Study patterns in urban fire causes to inform policy intervention and emergency 
 - 5 PCs adequately explain the underlying structure of the data (77% of the variation of the data)
 
 ### Multidimensional Scaling
-- Kruskal non-metric multidimensional scaling
+- Apply Kruskal non-metric multidimensional scaling
 - Scree plot used to select the number of dimensions (k): lowest stress score while allowing reasonable visualization: k = 3
 - Procrustes analysis was performed to measure the difference between Kruskal, Sammon, and Classical scaling methods
